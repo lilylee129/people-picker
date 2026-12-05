@@ -2,7 +2,7 @@
 
 A clean, interactive people picker component built with React + Vite. This demo showcases search, multi-select, and keyboard navigation features.
 
-**Live Demo:** https://lilylee129.github.io/people-picker/
+**Live Demo:** https://lilylee129.github.io/people-picker/ *(Requires GitHub Pages to be enabled - see [Deployment](#deployment) section)*
 
 ## Features
 
@@ -38,6 +38,20 @@ The app will be available at `http://localhost:5173`
 - **React 18** - UI framework
 - **Vite** - Build tool and dev server
 - **Vanilla CSS** - Styling
+
+## Deployment
+
+The repository includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) that automatically builds and deploys to GitHub Pages on every push to `main`.
+
+**To enable the live demo:**
+
+1. Go to the repository **Settings** tab
+2. Navigate to **Pages** in the left sidebar
+3. Under **Build and deployment**:
+   - Source: Select **GitHub Actions**
+4. The workflow will automatically run on the next push, or you can manually trigger it from the **Actions** tab
+
+Once enabled, the demo will be available at: **https://lilylee129.github.io/people-picker/**
 
 ## About This Demo
 

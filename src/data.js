@@ -1,0 +1,22 @@
+export const samplePeople = [
+  { id: 1, name: 'Sarah Chen', role: 'Product Manager', color: '#6366f1' },
+  { id: 2, name: 'Michael Rodriguez', role: 'Software Engineer', color: '#8b5cf6' },
+  { id: 3, name: 'Emily Thompson', role: 'UX Designer', color: '#ec4899' },
+  { id: 4, name: 'David Kim', role: 'Data Scientist', color: '#f59e0b' },
+  { id: 5, name: 'Jessica Martinez', role: 'Engineering Manager', color: '#10b981' },
+  { id: 6, name: 'James Wilson', role: 'Frontend Developer', color: '#3b82f6' },
+  { id: 7, name: 'Linda Zhang', role: 'Backend Developer', color: '#06b6d4' },
+  { id: 8, name: 'Robert Taylor', role: 'DevOps Engineer', color: '#14b8a6' },
+  { id: 9, name: 'Maria Garcia', role: 'QA Engineer', color: '#84cc16' },
+  { id: 10, name: 'Thomas Anderson', role: 'Technical Writer', color: '#a855f7' },
+  { id: 11, name: 'Jennifer Lee', role: 'Product Designer', color: '#f43f5e' },
+  { id: 12, name: 'Christopher Brown', role: 'Security Engineer', color: '#ef4444' },
+  { id: 13, name: 'Amanda Davis', role: 'Marketing Manager', color: '#f97316' },
+  { id: 14, name: 'Daniel Miller', role: 'Sales Director', color: '#eab308' },
+  { id: 15, name: 'Michelle White', role: 'HR Manager', color: '#22c55e' },
+  { id: 16, name: 'Kevin Johnson', role: 'Business Analyst', color: '#6366f1' },
+  { id: 17, name: 'Laura Martinez', role: 'Content Strategist', color: '#8b5cf6' },
+  { id: 18, name: 'Andrew Clark', role: 'Systems Architect', color: '#ec4899' },
+  { id: 19, name: 'Rachel Green', role: 'UI Developer', color: '#06b6d4' },
+  { id: 20, name: 'Matthew Scott', role: 'Mobile Developer', color: '#14b8a6' }
+]
